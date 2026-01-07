@@ -1,0 +1,51 @@
+{
+  "name": "peertube-plugin-okas-dev",
+  "description": "PeerTube plugin to add author data for videos.",
+  "version": "1.0.34",
+  "author": "yarkolife",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yarkolife/peertube-plugin-ok.git"
+  },
+  "license": "AGPL-3.0",
+  "bugs": "https://github.com/yarkolife/peertube-plugin-ok/issues",
+  "clientScripts": [
+    {
+      "script": "dist/video-edit-client-plugin.js",
+      "scopes": [
+        "video-edit"
+      ]
+    },
+    {
+      "script": "dist/video-watch-client-plugin.js",
+      "scopes": [
+        "video-watch"
+      ]
+    }
+  ],
+  "css": [],
+  "peertubeUpdatePolicy": "automatic",
+  "engine": {
+    "peertube": ">=5.2.0"
+  },
+  "homepage": "https://github.com/yarkolife/peertube-plugin-ok",
+  "keywords": [
+    "peertube",
+    "plugin",
+    "sendeverantwortung"
+  ],
+  "library": "./main.js",
+  "scripts": {
+    "prepare": "npm run build",
+    "build": "node ./scripts/build.js"
+  },
+  "staticDirs": {},
+  "translations": {},
+  "devDependencies": {
+    "esbuild": "^0.17.11"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.9",
+    "node-html-parser": "^6.1.5"
+  }
+}
